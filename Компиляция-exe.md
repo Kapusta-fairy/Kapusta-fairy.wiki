@@ -1,2 +1,0 @@
-Обычно для этой задачи используется [pyinstaller](https://pypi.org/project/pyinstaller/),
-но мне понравился [auto-py-to-exe](https://pypi.org/project/auto-py-to-exe/), он открывает в браузере форму для создания ехе через pyinstaller
