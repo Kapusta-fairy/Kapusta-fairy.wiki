@@ -6,7 +6,7 @@
 
 Затем создайте атрибуты класса с фиксированными значениями, которые будут доступными допустимыми значениями.
 
-![image](https://user-images.githubusercontent.com/106178214/234469571-c8642aca-727e-4971-9e62-358d994f182e.png)
+![image](https://user-images.githubusercontent.com/106178214/234472621-4a3a5017-76f2-49b0-a4a8-2748726a69bf.png)
 
 # Redis
 `pip install fastapi-cache2[redis]`
