@@ -13,4 +13,11 @@
 startup это ивент при старте приложения
 
 ![image](https://user-images.githubusercontent.com/106178214/234472047-96ee66b6-5008-4070-9e60-48e12ba4301f.png)
+# Annotated
+
+    gt: >
+    ge: >=
+    lt: <
+    le: <=
+
 
