@@ -20,4 +20,6 @@ startup это ивент при старте приложения
     lt: <
     le: <=
 
+например:
+`size: Annotated[float, Query(gt=0, lt=10.5)]`
 
