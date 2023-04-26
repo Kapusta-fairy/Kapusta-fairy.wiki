@@ -1,8 +1,8 @@
-### Create an Enum class
+### Валидация значений на выбор
 
-Import Enum and create a sub-class that inherits from str and from Enum.
+Импортируйте Enum и создайте подкласс, наследуемый от str и от Enum.
 
-By inheriting from str the API docs will be able to know that the values must be of type string and will be able to render correctly.
+Унаследовав от str, документы API смогут узнать, что значения должны иметь строковый тип, и смогут правильно отображаться.
 
-Then create class attributes with fixed values, which will be the available valid values:
+Затем создайте атрибуты класса с фиксированными значениями, которые будут доступными допустимыми значениями.
 ![image](https://user-images.githubusercontent.com/106178214/234469571-c8642aca-727e-4971-9e62-358d994f182e.png)
